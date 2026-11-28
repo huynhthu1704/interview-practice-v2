@@ -6,13 +6,34 @@
       "id": "F-001",
       "name": "This portal is used to practice interview…",
       "idea": {
-        "intent": "This portal is used to practice interview question, allowing user to import their interview banks, practice with them with filling blanks or other exercise",
-        "problem": "",
-        "users": [],
-        "outcomeMetric": "",
-        "scopeIn": [],
-        "scopeOut": [],
-        "risks": []
+        "intent": "People preparing for job interviews can turn their own interview question banks into active practice, so they rehearse answers in a way that helps them recall and say them confidently.",
+        "problem": "People preparing for interviews keep their questions and answers in their own notes or banks. Re-reading them is passive and does little to test recall. There is no single place where they can load their own bank and practise it actively, for example by filling in blanks or doing other exercises. The need statement does not say which other exercise types are wanted or how the bank is formatted.",
+        "users": [
+          "Job seekers preparing for interviews who already have their own question banks",
+          "Learners who want repeated self-testing on interview answers"
+        ],
+        "outcomeMetric": "A user can bring their own interview question bank into the portal and practise it with at least one active exercise (fill-in-the-blank), and can see how they did. The portal is then ready to add other exercise types.",
+        "scopeIn": [
+          "Import a user's interview question bank into the portal",
+          "Practise imported questions with a fill-in-the-blank exercise",
+          "Give feedback on whether each answer was right or wrong",
+          "Run as a static web app published on GitHub Pages"
+        ],
+        "scopeOut": [
+          "Exercise types other than fill-in-the-blank (later, once the first one works)",
+          "User accounts and cloud sync across devices",
+          "AI-generated questions or AI grading of answers",
+          "A shared or public question library"
+        ],
+        "risks": [
+          "The import format is not defined. Banks in different formats may not load cleanly, so the supported format(s) need to be confirmed.",
+          "How blanks are made from a question or answer is not defined. Poorly chosen blanks would make the practice unhelpful.",
+          "The app is static, so saved banks and progress live only in the user's browser. Clearing browser data would lose them.",
+          "'Other exercise' is open-ended and could grow the scope unless it is limited."
+        ],
+        "approvedBy": "huynhthingocthu1704@gmail.com (super admin)",
+        "approvedAt": "2026-11-28T05:14:09.158Z",
+        "need": "This portal is used to practice interview question, allowing user to import their interview banks, practice with them with filling blanks or other exercise"
       },
       "createdAt": "2026-11-28T05:00:55.550Z"
     }
