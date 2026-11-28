@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "stack": "Static web app (HTML/JS ES modules), node:test, GitHub Pages",
+  "features": [
+    {
+      "id": "F-001",
+      "name": "This portal is used to practice interview…",
+      "idea": {
+        "intent": "This portal is used to practice interview question, allowing user to import their interview banks, practice with them with filling blanks or other exercise",
+        "problem": "",
+        "users": [],
+        "outcomeMetric": "",
+        "scopeIn": [],
+        "scopeOut": [],
+        "risks": []
+      },
+      "createdAt": "2026-11-28T05:00:55.550Z"
+    }
+  ],
+  "requirements": [],
+  "tests": [],
+  "decisions": []
+}
