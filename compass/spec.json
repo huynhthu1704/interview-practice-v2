@@ -19,5 +19,9 @@
   ],
   "requirements": [],
   "tests": [],
-  "decisions": []
+  "decisions": [],
+  "designTool": {
+    "kind": "figma",
+    "url": "https://www.figma.com/design/QY4rb8j82LQsjCsbv4FBSR/Interview-Practice?node-id=0-1&t=qJDxeXEl7QKwTvCC-1"
+  }
 }
